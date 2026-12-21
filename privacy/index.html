@@ -3,11 +3,21 @@
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif}
 main{max-width:680px;margin:0 auto;padding:48px 20px 80px}h1{font-size:30px;line-height:1.2;margin:0 0 8px;text-wrap:balance}h2{font-size:19px;margin:32px 0 6px}
 li{margin:6px 0}a{color:var(--accent)}nav{display:flex;gap:16px;margin-bottom:36px;font-size:15px;flex-wrap:wrap}nav b{display:flex;align-items:center;gap:8px}
-.mark{width:12px;height:12px;border-radius:3px;background:var(--accent);display:inline-block}footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}</style></head><body><main><nav><b><span class="mark"></span>Truegauge</b><a href="../support/">Support</a><a href="../privacy/">Privacy</a></nav><h1>Truegauge privacy policy</h1>
-<p>Effective 5 October 2026. Developer: Hemal Modi. Contact: <a href="mailto:hemalmodi3@gmail.com">hemalmodi3@gmail.com</a>.</p>
-<p>Truegauge shows how your iPhone, iPad, Apple Watch and Mac are doing: CPU, memory, storage, network, battery and thermal level, plus a set of tools. This page says what the app does with your data. The short version: it does not collect any.</p>
+.mark{width:12px;height:12px;border-radius:3px;background:var(--accent);display:inline-block}footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0}th,td{text-align:left;vertical-align:top;padding:8px 10px 8px 0;border-bottom:1px solid var(--line)}.scroll{overflow-x:auto}</style></head><body><main><nav><b><span class="mark"></span>Truegauge</b><a href="../support/">Support</a><a href="../privacy/">Privacy</a></nav><h1>Truegauge privacy policy</h1>
+<p>Effective 21 December 2026. Developer: Hemal Modi. Contact: <a href="mailto:hemalmodi3@gmail.com">hemalmodi3@gmail.com</a>.</p>
+<p>Truegauge shows how your iPhone, iPad, Apple Watch and Mac are doing: CPU, memory, storage, network, battery and thermal level, plus a set of tools. This page says what the app does with your data. The short version: your readings stay on your device, and the app sends anonymous usage events that you can turn off.</p>
 <h2>What we collect</h2>
-<p>Nothing. Truegauge has no account, no sign-in and no analytics. It has no advertising and no tracking. I do not run a server that the app talks to, so I never receive your readings, your location, your host names or anything else.</p>
+<p>Truegauge has no account and no sign-in. It has no advertising and does not track you across apps or websites. I do not run a server of my own, and I never receive your readings, your location, your host names or anything you type.</p>
+<p>The one thing the app sends is anonymous usage data.</p>
+<h2>Anonymous usage data</h2>
+<p>The iPhone, iPad, Mac, Apple Vision Pro and Apple Watch apps send anonymous usage events to PostHog, an analytics service with servers in the United States. I use them to see which screens and features are used and where people leave the Pro screen. The widgets, complications and extensions send nothing.</p>
+<ul>
+<li><strong>What an event says.</strong> What happened (a screen opened, a check-up finished, a purchase was canceled), with the app version, the device model, the system version and whether Pro is active.</li>
+<li><strong>Who it is tied to.</strong> Each install gets a random ID. It is not linked to your name, your Apple Account or an advertising identifier, and it is not used to track you.</li>
+<li><strong>What is never in an event.</strong> Readings, battery or temperature values, device names, hosts, commands, addresses, your location, prices or anything you type.</li>
+<li><strong>Location.</strong> Like any internet connection, an event reaches PostHog from your network address. PostHog is told not to look up a location from it.</li>
+</ul>
+<p>To stop, turn off <strong>Share anonymous usage data</strong> in the app's Settings. Sending stops at once. The Apple Watch app has no switch of its own and follows the one on your iPhone.</p>
 <h2>What stays on your device</h2>
 <ul>
 <li>Readings and history charts from the dashboard and charging sessions.</li>
@@ -15,24 +25,30 @@ li{margin:6px 0}a{color:var(--accent)}nav{display:flex;gap:16px;margin-bottom:36
 <li>Your Pro purchase status, which the app reads from StoreKit.</li>
 </ul>
 <p>The last iPhone reading shown on your Apple Watch travels between your own paired devices through Apple's system. I cannot read it.</p>
+<h2>My devices (off until you turn it on)</h2>
+<p>When you turn on My devices, the device saves a small record to your own iCloud: the name you give it, its kind, battery level, whether it is charging, its thermal state and the time. Your other devices signed in to the same iCloud account read it. Apple stores it in your account. I cannot read it. Turn My devices off and that device's record is deleted.</p>
 <h2>Permissions and why the app asks</h2>
 <p>The app asks only when you open a tool that needs the permission.</p>
-<p>| Permission | Used for | Where it goes |</p>
-<p>| --- | --- | --- |</p>
-<p>| Location | Compass heading, GPS readout, and the motion tracker, which keeps recording a route in the background only while you record one | Stays on your device |</p>
-<p>| Local network | Ping, Telnet and SSH to devices on your own network, only when you run them | Goes only to the device you entered |</p>
-<p>| Microphone | Decibel meter. Audio is never recorded or saved | Stays on your device |</p>
-<p>| Camera | Scanning QR codes | Stays on your device |</p>
-<p>| Motion and pressure sensors | Barometer, altimeter, motion tracker | Stays on your device |</p>
-<p>| Photo library (add only) | Saving a QR code you made. The app never reads your photos | Your photo library |</p>
+<div class="scroll"><table><thead><tr><th>Permission</th><th>Used for</th><th>Where it goes</th></tr></thead><tbody>
+<tr><td>Location</td><td>Compass heading, GPS readout, and the motion tracker, which keeps recording a route in the background only while you record one</td><td>Stays on your device</td></tr>
+<tr><td>Local network</td><td>Ping, Telnet and SSH to devices on your own network, only when you run them</td><td>Goes only to the device you entered</td></tr>
+<tr><td>Microphone</td><td>Decibel meter. Audio is never recorded or saved</td><td>Stays on your device</td></tr>
+<tr><td>Camera</td><td>Scanning QR codes</td><td>Stays on your device</td></tr>
+<tr><td>Motion and pressure sensors</td><td>Barometer, altimeter, motion tracker</td><td>Stays on your device</td></tr>
+<tr><td>Photo library (add only)</td><td>Saving a QR code you made</td><td>Your photo library</td></tr>
+<tr><td>A screenshot you pick</td><td>Reading Maximum Capacity and Cycle Count from a Battery Health screenshot you choose. Read on the device; the picture is not kept or sent</td><td>Stays on your device</td></tr>
+</tbody></table></div>
 <p>You can change any of these in Settings (iOS) or System Settings (Mac).</p>
 <h2>Network use</h2>
-<p>Truegauge connects to the network in one case only.</p>
+<p>Truegauge connects to the network in these cases only.</p>
 <p><strong>Tools you run.</strong> Ping, Telnet and SSH connect to the hosts you type in. Those connections go straight from your device to that host. SSH traffic is encrypted by the SSH protocol. I do not see it.</p>
+<p><strong>Anonymous usage data.</strong> Events go to PostHog, as described above, unless you turn them off.</p>
+<p><strong>My devices.</strong> If you turn it on, the record described above goes to your own iCloud.</p>
+<p><strong>The App Store.</strong> The app asks the App Store for the Pro price and your purchase status.</p>
 <h2>Purchases</h2>
 <p>Truegauge Pro is a one-time purchase handled by the App Store. Apple processes the payment. I do not get your name, card details or Apple ID.</p>
 <h2>Children</h2>
-<p>The app is rated 4+ and collects no personal information from anyone, including children.</p>
+<p>The app is rated 4+ and collects no personal information from anyone, including children. The anonymous usage data described above is the only thing it sends.</p>
 <h2>Changes</h2>
 <p>If this policy changes, the new version will be posted on this page with a new effective date. A change that adds data collection would ship in an app update that says so in the release notes.</p>
 <h2>Contact</h2>
